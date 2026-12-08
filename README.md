@@ -8,13 +8,13 @@
 
 ## Overview
 
-This project generates an isometric 3D city based on your GitHub commits from the last 7 days. Each building represents a day's commits — the more commits, the bigger the building!
+This project turns the last seven days of your GitHub contribution calendar into an isometric city. Each sign displays that day's contribution count, and the building grows with that count.
 
 <br>
 
 ## Building Types
 
-| Commits | Building | Preview |
+| Contributions | Building | Preview |
 |---------|----------|---------|
 | 0 | No building | - |
 | 1-3 | Lantern (Xsmall.svg) | ![Xsmall](./assets/Xsmall.svg) |
@@ -24,28 +24,34 @@ This project generates an isometric 3D city based on your GitHub commits from th
 
 <br>
 
-## Setup
+## Add the city to your GitHub profile
 
-### Step 1. Create Repository
+### 1. Fork the project
 
-- Fork this repository.
+Fork this repository to your personal GitHub account.
 
-### Step 2. Create Personal Access Token
+### 2. Create and save a token
 
-1. GitHub Settings → Developer settings → Personal access tokens → Tokens (classic)
-2. Generate new token with `repo` scope
-3. Add the token to repository Secrets as `PAT_TOKEN`
+1. In **your GitHub account settings**, open **Developer settings → Personal access tokens → Tokens (classic)**. Create and copy a token.
+2. In **your fork’s settings**, open **Secrets and variables → Actions → New repository secret**. Name the secret `PAT_TOKEN` and paste the token as its value.
 
-### Step 3. Run Workflow
+### 3. Enable scheduled refreshes
 
-1. Actions → Generate Contribution City → Run workflow
-2. After completion, add to your README.md:
+In your fork, open **Actions → Generate Contribution City** and select **Enable workflow** if it’s disabled. Runs are scheduled at `:00`, `:15`, `:30`, and `:45` past the hour. Select **Run workflow** to refresh on demand. Look for `contribution-city.svg` in your fork after the first successful run.
+
+### 4. Add the image to your profile README
+
+Add this line to `README.md` in your public profile repository (`YOUR_USERNAME/YOUR_USERNAME`). Use your GitHub username for `YOUR_USERNAME` and your fork’s repository name for `YOUR_FORK`. [GitHub profile README guide](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 
 ```md
-![Contribution City](https://raw.githubusercontent.com/{{USERNAME}}/{{REPO_NAME}}/main/contribution-city.svg)
+![Contribution City](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_FORK/HEAD/contribution-city.svg)
 ```
 
-> Replace `{{USERNAME}}` and `{{REPO_NAME}}` with your GitHub username and repository name.
+## Local preview and tests
+
+For a local preview with sample data, run `node generate-city.js --demo`.
+
+Run `node --test` to verify that the seven signs match the calendar counts and that a failed API request preserves the SVG.
 
 ## Project Structure
 
@@ -53,7 +59,7 @@ This project generates an isometric 3D city based on your GitHub commits from th
 your-repo/
 ├── .github/
 │   └── workflows/
-│       └── generate-city.yml
+│       └── contribution-city.yml
 ├── assets/
 │   ├── font/
 │   │   └── Galmuri11.ttf
@@ -62,15 +68,17 @@ your-repo/
 │   ├── MON.svg ~ SUN.svg
 │   └── 0.svg ~ 9.svg
 ├── generate-city.js
+├── docs/
+│   └── README.ko.md
 └── README.md
 ```
 
-## Environment Variables
+## Generator Environment Variables
 
 | Variable | Required | Description |
 |----------|----------|-------------|
-| `PAT_TOKEN` | Yes | Access token |
-| `GITHUB_USERNAME` | Yes | Target GitHub username |
+| `GITHUB_TOKEN` | Yes | Contribution API token. The workflow supplies it from the `PAT_TOKEN` repository secret |
+| `GITHUB_USERNAME` | Yes | GitHub username whose calendar to read. The workflow uses the destination repository owner |
 
 ## Acknowledgements
 
