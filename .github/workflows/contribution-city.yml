@@ -2,7 +2,7 @@ name: Generate Contribution City
 
 on:
   schedule:
-    - cron: '0,15,30,45 * * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 jobs:
@@ -68,7 +68,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-          CITY_THEME_ASSETS_DIR: ${{ github.workspace }}/publish/${{ matrix.branch == 'theme/icecream' && 'assets/themes/icecream' || 'assets' }}
+          CITY_THEME_ASSETS_DIR: ${{ github.workspace }}/generator/${{ matrix.branch == 'theme/icecream' && 'assets/themes/icecream' || 'assets' }}
           CITY_OUTPUT_PATH: ${{ github.workspace }}/publish/contribution-city.svg
 
       - name: Commit & Push

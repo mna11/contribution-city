@@ -37,7 +37,7 @@ Fork this repository to your personal GitHub account.
 
 ### 3. Enable scheduled refreshes
 
-In your fork, open **Actions → Generate Contribution City** and select **Enable workflow** if it’s disabled. Runs are scheduled at `:00`, `:15`, `:30`, and `:45` past the hour. Select **Run workflow** to refresh on demand. Look for `contribution-city.svg` in your fork after the first successful run.
+In your fork, open **Actions → Generate Contribution City** and select **Enable workflow** if it’s disabled. The city is scheduled to refresh once an hour at `:00`. Select **Run workflow** to refresh on demand. Look for `contribution-city.svg` in your fork after the first successful run.
 
 ### 4. Add the image to your profile README
 
@@ -49,7 +49,7 @@ Add this line to `README.md` in your public profile repository (`YOUR_USERNAME/Y
 
 ### Icecream theme
 
-To include `theme/icecream` when forking, clear **Copy the main branch only**. The same scheduled or manual run updates both images when the fork has that branch. [GitHub forking guide](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo#forking-a-repository)
+To include `theme/icecream` when forking, clear **Copy the main branch only**. The workflow reads the Icecream assets from the default branch and publishes the SVG to `theme/icecream`. The same scheduled or manual run updates both images. [GitHub forking guide](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo#forking-a-repository)
 
 ![Icecream city preview](docs/icecream-preview.png)
 

@@ -37,7 +37,7 @@ GitHub 프로필 기여 캘린더의 최근 7일을 아이소메트릭 도시로
 
 ### 3. 예약 갱신 켜기
 
-포크에서 **Actions → Generate Contribution City**를 열고 비활성 상태라면 **Enable workflow**를 누르세요. 매시 `00`, `15`, `30`, `45`분에 실행이 예약됩니다. 바로 갱신하려면 **Run workflow**를 누르세요. 첫 실행이 성공하면 포크에 `contribution-city.svg`가 생깁니다.
+포크에서 **Actions → Generate Contribution City**를 열고 비활성 상태라면 **Enable workflow**를 누르세요. 매시 정각에 갱신이 예약됩니다. 바로 갱신하려면 **Run workflow**를 누르세요. 첫 실행이 성공하면 포크에 `contribution-city.svg`가 생깁니다.
 
 ### 4. 프로필 README에 이미지 붙이기
 
@@ -49,7 +49,7 @@ GitHub 프로필 기여 캘린더의 최근 7일을 아이소메트릭 도시로
 
 ### 아이스크림 테마
 
-포크할 때 **Copy the main branch only**를 해제하면 `theme/icecream`도 복사됩니다. 포크에 이 브랜치가 있으면 예약 실행이나 수동 실행 한 번으로 두 이미지가 갱신됩니다. [GitHub 포크 안내](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo#forking-a-repository)
+포크할 때 **Copy the main branch only**를 해제하면 `theme/icecream`도 복사됩니다. 워크플로는 기본 브랜치에서 아이스크림 에셋을 읽고 `theme/icecream`에 SVG를 게시합니다. 예약 실행이나 수동 실행 한 번으로 두 이미지가 갱신됩니다. [GitHub 포크 안내](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo#forking-a-repository)
 
 ![아이스크림 도시 미리 보기](./icecream-preview.png)
 
