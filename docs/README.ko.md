@@ -47,6 +47,16 @@ GitHub 프로필 기여 캘린더의 최근 7일을 아이소메트릭 도시로
 ![Contribution City](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_FORK/HEAD/contribution-city.svg)
 ```
 
+### 아이스크림 테마
+
+포크할 때 **Copy the main branch only**를 해제하면 `theme/icecream`도 복사됩니다. 포크에 이 브랜치가 있으면 예약 실행이나 수동 실행 한 번으로 두 이미지가 갱신됩니다. [GitHub 포크 안내](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo#forking-a-repository)
+
+![아이스크림 도시 미리 보기](./icecream-preview.png)
+
+```md
+![Icecream Contribution City](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_FORK/refs/heads/theme/icecream/contribution-city.svg)
+```
+
 ## 로컬 미리 보기와 테스트
 
 로컬에서 예시 데이터로 미리 보려면 `node generate-city.js --demo`를 실행하세요.
@@ -79,6 +89,8 @@ your-repo/
 |------|------|------|
 | `GITHUB_TOKEN` | 예 | 기여 캘린더 조회 토큰. 워크플로는 저장소의 `PAT_TOKEN` 시크릿에서 읽습니다 |
 | `GITHUB_USERNAME` | 예 | 조회할 GitHub 사용자 이름. 워크플로는 도시를 게시하는 저장소의 소유자를 사용합니다 |
+| `CITY_THEME_ASSETS_DIR` | 아니요 | 배경·건물·표지판 폴더. 기본값은 `assets/` |
+| `CITY_OUTPUT_PATH` | 아니요 | SVG 저장 경로. 기본값은 생성 스크립트와 같은 폴더의 `contribution-city.svg` |
 
 ## 참고
 

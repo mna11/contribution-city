@@ -7,9 +7,10 @@ const GITHUB_USERNAME = process.env.GITHUB_USERNAME;
 
 // SVG 파일들 로드
 const assetsDir = path.join(__dirname, 'assets');
+const themeAssetsDir = process.env.CITY_THEME_ASSETS_DIR || assetsDir;
 
-function loadSVGContent(filename) {
-    const filepath = path.join(assetsDir, filename);
+function loadSVGContent(filename, directory = assetsDir) {
+    const filepath = path.join(directory, filename);
     if (fs.existsSync(filepath)) {
         return fs.readFileSync(filepath, 'utf8');
     }
@@ -22,6 +23,13 @@ function extractSVGInner(svgContent) {
     // SVG 태그 제거하고 내부 내용만 추출
     const match = svgContent.match(/<svg[^>]*>([\s\S]*)<\/svg>/i);
     return match ? match[1] : svgContent;
+}
+
+function scopeSVGIds(svgContent, prefix) {
+    const ids = new Set(Array.from(svgContent.matchAll(/\sid=["']([^"']+)["']/g), match => match[1]));
+    return svgContent.replace(/(\bid=["']|\bhref=["']#|url\(["']?#)([\w:.-]+)/g, (match, marker, id) => {
+        return ids.has(id) ? `${marker}${prefix}-${id}` : match;
+    });
 }
 
 // GitHub contribution 데이터 가져오기
@@ -130,6 +138,18 @@ const BUILDING_OFFSETS = {
     'Big':    { x: -126, y: -212 }, // Big은 가장 크므로 y 오프셋 가장 큼
 };
 
+function loadThemeArtwork() {
+    const names = ['Base', ...WEEKDAY_NAMES, ...Object.keys(BUILDING_OFFSETS)];
+    return Object.fromEntries(names.map(name => {
+        const filename = `${name}.svg`;
+        const artwork = loadSVGContent(filename, themeAssetsDir);
+        if (!artwork) {
+            throw new Error(`Missing theme asset ${filename} in ${themeAssetsDir}`);
+        }
+        return [name, artwork];
+    }));
+}
+
 // 단일 숫자 SVG 생성
 function createNumberSVG(count, baseX, baseY) {
     const digit = count.toString();
@@ -198,6 +218,7 @@ async function generateContributionCity() {
         throw new Error('The contribution calendar contains fewer than seven days.');
     }
 
+    const artwork = loadThemeArtwork();
     const fontBase64 = loadFontBase64();
     const yearContributions = calendar.totalContributions;
     const weekContributions = weekData.reduce((sum, day) => sum + day.contributionCount, 0);
@@ -205,10 +226,7 @@ async function generateContributionCity() {
     console.log(`Year contributions: ${yearContributions}`);
     console.log(`Week contributions: ${weekContributions}`);
 
-    const baseSvg = loadSVGContent('Base.svg');
-    if (!baseSvg) {
-        throw new Error('Base.svg not found.');
-    }
+    const baseSvg = artwork.Base;
     
     // Base SVG의 viewBox와 크기 추출
     const viewBoxMatch = baseSvg.match(/viewBox="([^"]+)"/);
@@ -322,38 +340,28 @@ async function generateContributionCity() {
         // 건물 추가 (기여가 있을 경우에만)
         const buildingType = getBuildingType(contributionCount);
         if (buildingType) {
-            const buildingSvg = loadSVGContent(`${buildingType}.svg`);
-            if (buildingSvg) {
-                const buildingPos = POSITIONS.buildings[i];
-                const buildingInner = extractSVGInner(buildingSvg);
-                const offset = BUILDING_OFFSETS[buildingType];
-                
-                svgContent += `<!-- Day ${i + 1} (${weekday}) Building (${buildingType}) - ${contributionCount} contributions -->\n`;
-                svgContent += `<g transform="translate(${buildingPos.x + offset.x}, ${buildingPos.y + offset.y})">\n`;
-                svgContent += buildingInner;
-                svgContent += `</g>\n\n`;
-            }
-        }
-        
-        // 표지판 추가 (해당 요일의 표지판 SVG 사용)
-        const signSvg = loadSVGContent(`${weekday}.svg`);
-        if (signSvg) {
-            const signPos = POSITIONS.signs[i];
-            const signInner = extractSVGInner(signSvg);
-            svgContent += `<!-- Day ${i + 1} (${weekday}) Sign -->\n`;
-            svgContent += `<g transform="translate(${signPos.x}, ${signPos.y})">\n`;
-            svgContent += signInner;
-            
-            // 숫자 추가
-            svgContent += createNumberSVG(contributionCount, POSITIONS.numberOffset.x, POSITIONS.numberOffset.y);
+            const buildingPos = POSITIONS.buildings[i];
+            const buildingInner = scopeSVGIds(extractSVGInner(artwork[buildingType]), `building-${i + 1}`);
+            const offset = BUILDING_OFFSETS[buildingType];
+
+            svgContent += `<!-- Day ${i + 1} (${weekday}) Building (${buildingType}) - ${contributionCount} contributions -->\n`;
+            svgContent += `<g transform="translate(${buildingPos.x + offset.x}, ${buildingPos.y + offset.y})">\n`;
+            svgContent += buildingInner;
             svgContent += `</g>\n\n`;
         }
+
+        const signPos = POSITIONS.signs[i];
+        svgContent += `<!-- Day ${i + 1} (${weekday}) Sign -->\n`;
+        svgContent += `<g transform="translate(${signPos.x}, ${signPos.y})">\n`;
+        svgContent += extractSVGInner(artwork[weekday]);
+        svgContent += createNumberSVG(contributionCount, POSITIONS.numberOffset.x, POSITIONS.numberOffset.y);
+        svgContent += `</g>\n\n`;
     }
     
     svgContent += '</svg>';
     
     // 파일 저장
-    const outputPath = path.join(__dirname, 'contribution-city.svg');
+    const outputPath = process.env.CITY_OUTPUT_PATH || path.join(__dirname, 'contribution-city.svg');
     fs.writeFileSync(outputPath, svgContent);
     console.log(`Generated: ${outputPath}`);
     
