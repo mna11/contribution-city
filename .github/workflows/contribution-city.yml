@@ -3,6 +3,7 @@ name: Generate Contribution City
 on:
   schedule:
     - cron: '0,15,30,45 * * * *'
+  workflow_dispatch:
 
 concurrency:
   group: contribution-city-${{ github.ref }}
@@ -63,7 +64,7 @@ jobs:
             last_success="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
           elif last_success="$(timeout 15s gh api --method GET \
             "repos/${GITHUB_REPOSITORY}/actions/workflows/contribution-city.yml/runs" \
-            -f branch="$GITHUB_REF_NAME" -f event=schedule -f status=success -F per_page=1 \
+            -f branch="$GITHUB_REF_NAME" -f status=success -F per_page=1 \
             --jq '.workflow_runs[0].updated_at // empty')"; then
             last_success="${last_success:-No successful run yet}"
           else
