@@ -26,11 +26,16 @@ function extractSVGInner(svgContent) {
 
 // GitHub contribution 데이터 가져오기
 async function fetchContributions() {
+    if (!GITHUB_TOKEN || !GITHUB_USERNAME) {
+        throw new Error('GITHUB_TOKEN and GITHUB_USERNAME are required. Use --demo for a local preview.');
+    }
+
     const query = `
     query($username: String!) {
         user(login: $username) {
             contributionsCollection {
                 contributionCalendar {
+                    totalContributions
                     weeks {
                         contributionDays {
                             contributionCount
@@ -43,57 +48,46 @@ async function fetchContributions() {
         }
     }`;
 
-    try {
-        const response = await fetch('https://api.github.com/graphql', {
-            method: 'POST',
-            headers: {
-                'Authorization': `Bearer ${GITHUB_TOKEN}`,
-                'Content-Type': 'application/json',
-            },
-            body: JSON.stringify({
-                query,
-                variables: { username: GITHUB_USERNAME }
-            })
-        });
-
-        const data = await response.json();
-        
-        if (data.errors) {
-            console.error('GraphQL errors:', data.errors);
-            return null;
-        }
-
-        return data.data.user.contributionsCollection.contributionCalendar;
-    } catch (error) {
-        console.error('Error fetching contributions:', error);
-        return null;
+    const response = await fetch('https://api.github.com/graphql', {
+        method: 'POST',
+        headers: {
+            'Authorization': `Bearer ${GITHUB_TOKEN}`,
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ query, variables: { username: GITHUB_USERNAME } }),
+        signal: AbortSignal.timeout(30_000),
+    });
+    if (!response.ok) {
+        throw new Error(`GitHub GraphQL returned HTTP ${response.status}`);
     }
+
+    const data = await response.json();
+    if (data.errors?.length) {
+        throw new Error(`GitHub GraphQL failed: ${data.errors.map(error => error.message).join('; ')}`);
+    }
+
+    const calendar = data.data?.user?.contributionsCollection?.contributionCalendar;
+    if (!Array.isArray(calendar?.weeks) || !Number.isInteger(calendar.totalContributions)) {
+        throw new Error('GitHub did not return a contribution calendar.');
+    }
+
+    return calendar;
 }
 
 // 최근 7일 데이터 가져오기
 function getLastWeekContributions(calendar) {
-    if (!calendar || !calendar.weeks) return [];
-    
-    const allDays = [];
-    calendar.weeks.forEach(week => {
-        week.contributionDays.forEach(day => {
-            allDays.push(day);
-        });
-    });
-    
-    // 날짜순 정렬 후 최근 7일 (과거 -> 현재 순서)
-    allDays.sort((a, b) => new Date(a.date) - new Date(b.date));
-    const lastWeek = allDays.slice(-7);
-    
-    return lastWeek;
+    return calendar.weeks
+        .flatMap(week => week.contributionDays)
+        .sort((a, b) => a.date.localeCompare(b.date))
+        .slice(-7);
 }
 
-// 커밋 수에 따른 건물 타입 결정
-function getBuildingType(commits) {
-    if (commits === 0) return null;
-    if (commits >= 1 && commits <= 3) return 'Xsmall';
-    if (commits >= 4 && commits <= 6) return 'Small';
-    if (commits >= 7 && commits <= 9) return 'Middle';
+// 기여 수에 따른 건물 타입 결정
+function getBuildingType(count) {
+    if (count === 0) return null;
+    if (count >= 1 && count <= 3) return 'Xsmall';
+    if (count >= 4 && count <= 6) return 'Small';
+    if (count >= 7 && count <= 9) return 'Middle';
     return 'Big'; // 10+
 }
 
@@ -180,64 +174,40 @@ function loadFontBase64() {
     return null;
 }
 
-// 메인 SVG 생성
-async function generateContributionCity() {
-    console.log('Fetching GitHub contributions...');
-    
-    // 폰트 로드
-    const fontBase64 = loadFontBase64();
-    
-    const calendar = await fetchContributions();
-    let weekData = calendar ? getLastWeekContributions(calendar) : [];
-
-    // 연간 커밋 수 계산 (최근 1년)
-    let yearCommits = 0;
-    if (calendar && calendar.weeks) {
-        calendar.weeks.forEach(week => {
-            week.contributionDays.forEach(day => {
-                yearCommits += day.contributionCount;
-            });
-        });
-    }
-    
-    // 테스트 데이터 (API가 없을 경우) - 최근 7일 시뮬레이션
+function createDemoCalendar() {
     const today = new Date();
-    const testData = [];
-    const testCommits = [3, 4, 1, 10, 6, 5, 11]; // 테스트용 커밋 수
-    
-    for (let i = 6; i >= 0; i--) {
+    const counts = [3, 4, 1, 10, 6, 5, 11];
+    const contributionDays = counts.map((contributionCount, index) => {
         const date = new Date(today);
-        date.setDate(date.getDate() - i);
-        testData.push({
-            contributionCount: testCommits[6 - i],
+        date.setUTCDate(date.getUTCDate() - (counts.length - 1 - index));
+        return {
+            contributionCount,
             date: date.toISOString().split('T')[0],
-            weekday: date.getDay()
-        });
-    }
-    
-    // API 데이터가 없으면 테스트 데이터 사용
-    if (weekData.length !== 7) {
-        weekData = testData;
-        yearCommits = 1234; // 테스트용 연간 커밋 수
-        console.log('Using test data (API unavailable)');
-    }
-    
-    // 주간 커밋 수 계산
-    const weekCommits = weekData.reduce((sum, d) => sum + d.contributionCount, 0);
-    
-    console.log('Last 7 days data:');
-    weekData.forEach((d, i) => {
-        const dayName = WEEKDAY_NAMES[new Date(d.date).getDay()];
-        console.log(`  ${i + 1}. ${d.date} (${dayName}): ${d.contributionCount} commits`);
+            weekday: date.getUTCDay(),
+        };
     });
-    console.log(`Year commits: ${yearCommits}`);
-    console.log(`Week commits: ${weekCommits}`);
-    
-    // Base SVG 로드
+    return { totalContributions: 1234, weeks: [{ contributionDays }] };
+}
+
+async function generateContributionCity() {
+    const demo = process.argv.includes('--demo');
+    console.log(demo ? 'Using demo contributions...' : 'Fetching GitHub contributions...');
+    const calendar = demo ? createDemoCalendar() : await fetchContributions();
+    const weekData = getLastWeekContributions(calendar);
+    if (weekData.length !== 7) {
+        throw new Error('The contribution calendar contains fewer than seven days.');
+    }
+
+    const fontBase64 = loadFontBase64();
+    const yearContributions = calendar.totalContributions;
+    const weekContributions = weekData.reduce((sum, day) => sum + day.contributionCount, 0);
+
+    console.log(`Year contributions: ${yearContributions}`);
+    console.log(`Week contributions: ${weekContributions}`);
+
     const baseSvg = loadSVGContent('Base.svg');
     if (!baseSvg) {
-        console.error('Base.svg not found!');
-        return;
+        throw new Error('Base.svg not found.');
     }
     
     // Base SVG의 viewBox와 크기 추출
@@ -334,9 +304,9 @@ async function generateContributionCity() {
 
 <!-- YEAR / WEEK 텍스트 -->
 <text x="50" y="1180" class="stats-label">YEAR:</text>
-<text x="220" y="1180" class="stats-text">${yearCommits}</text>
+<text x="220" y="1180" class="stats-text">${yearContributions}</text>
 <text x="50" y="1230" class="stats-label">WEEK:</text>
-<text x="220" y="1230" class="stats-text">${weekCommits}</text>
+<text x="220" y="1230" class="stats-text">${weekContributions}</text>
 
 `;
     
@@ -346,13 +316,11 @@ async function generateContributionCity() {
     
     // 7일치 데이터를 순서대로 배치 (첫번째가 가장 오래된 날, 마지막이 오늘)
     for (let i = 0; i < 7; i++) {
-        const dayData = weekData[i];
-        const commits = dayData ? dayData.contributionCount : 0;
-        const date = new Date(dayData.date);
-        const weekday = WEEKDAY_NAMES[date.getDay()];
+        const { contributionCount, weekday: weekdayIndex } = weekData[i];
+        const weekday = WEEKDAY_NAMES[weekdayIndex];
         
-        // 건물 추가 (커밋이 있을 경우에만)
-        const buildingType = getBuildingType(commits);
+        // 건물 추가 (기여가 있을 경우에만)
+        const buildingType = getBuildingType(contributionCount);
         if (buildingType) {
             const buildingSvg = loadSVGContent(`${buildingType}.svg`);
             if (buildingSvg) {
@@ -360,7 +328,7 @@ async function generateContributionCity() {
                 const buildingInner = extractSVGInner(buildingSvg);
                 const offset = BUILDING_OFFSETS[buildingType];
                 
-                svgContent += `<!-- Day ${i + 1} (${weekday}) Building (${buildingType}) - ${commits} commits -->\n`;
+                svgContent += `<!-- Day ${i + 1} (${weekday}) Building (${buildingType}) - ${contributionCount} contributions -->\n`;
                 svgContent += `<g transform="translate(${buildingPos.x + offset.x}, ${buildingPos.y + offset.y})">\n`;
                 svgContent += buildingInner;
                 svgContent += `</g>\n\n`;
@@ -377,7 +345,7 @@ async function generateContributionCity() {
             svgContent += signInner;
             
             // 숫자 추가
-            svgContent += createNumberSVG(commits, POSITIONS.numberOffset.x, POSITIONS.numberOffset.y);
+            svgContent += createNumberSVG(contributionCount, POSITIONS.numberOffset.x, POSITIONS.numberOffset.y);
             svgContent += `</g>\n\n`;
         }
     }
@@ -393,4 +361,7 @@ async function generateContributionCity() {
 }
 
 // 실행
-generateContributionCity().catch(console.error);
+generateContributionCity().catch(error => {
+    console.error(error.message);
+    process.exitCode = 1;
+});

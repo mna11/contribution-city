@@ -1,6 +1,6 @@
 # GitHub Contribution City
 
-![Contribution City](../contribution-city.svg)
+![기여 도시 미리 보기](./contribution-city-preview.png)
 
 [English](../README.md) | [한국어](README.ko.md)
 
@@ -8,13 +8,13 @@
 
 ## 개요
 
-이 프로젝트는 최근 7일간의 GitHub 커밋 수를 기반으로 아이소메트릭 3D 도시를 생성합니다. 각 건물은 하루의 커밋을 나타내며, 커밋 수가 많으면 많을 수록 큰 건물이 생성됩니다!
+GitHub 프로필 기여 캘린더의 최근 7일을 아이소메트릭 도시로 그립니다. 각 표지판에는 해당 날짜의 잔디와 같은 기여 수를 표시하고, 기여 수가 많을수록 큰 건물을 배치합니다.
 
 <br>
 
 ## 건물 종류
 
-| 커밋 수 | 건물 | 미리보기 |
+| 기여 수 | 건물 | 미리보기 |
 |---------|------|----------|
 | 0 | 건물 없음 | - |
 | 1-3 | 랜턴 (Xsmall.svg) | ![Xsmall](../assets/Xsmall.svg) |
@@ -24,28 +24,34 @@
 
 <br>
 
-## 설정 방법
+## GitHub 프로필에 도시 추가하기
 
-### 1단계. 저장소 생성
+### 1. 프로젝트 포크하기
 
-- 이 저장소를 Fork하세요. 
+이 저장소를 본인의 GitHub 계정으로 포크하세요.
 
-### 2단계. Personal Access Token 생성
+### 2. 토큰 발급하고 등록하기
 
-1. GitHub Settings → Developer settings → Personal access tokens → Tokens (classic)
-2. `repo` 권한으로 새 토큰 생성
-3. 저장소 Secrets에 `PAT_TOKEN`으로 등록
+1. **내 GitHub 계정 설정**에서 **Developer settings → Personal access tokens → Tokens (classic)**로 이동해 토큰을 발급하고 복사하세요.
+2. **포크한 저장소의 Settings**에서 **Secrets and variables → Actions → New repository secret**을 선택하세요. 이름에는 `PAT_TOKEN`, 값에는 복사한 토큰을 입력하세요.
 
-### 3단계. 워크플로우 실행
+### 3. 예약 갱신 켜기
 
-1. Actions → Generate Contribution City → Run workflow
-2. 완료 후 README.md에 추가:
+포크에서 **Actions → Generate Contribution City**를 열고 비활성 상태라면 **Enable workflow**를 누르세요. 매시 `00`, `15`, `30`, `45`분에 실행이 예약됩니다. 첫 실행이 성공하면 포크에 `contribution-city.svg`가 생깁니다.
+
+### 4. 프로필 README에 이미지 붙이기
+
+공개 저장소 `내아이디/내아이디`의 `README.md`에 아래 한 줄을 추가하세요. `YOUR_USERNAME`은 GitHub 아이디, `YOUR_FORK`는 포크한 저장소 이름으로 바꾸세요. [GitHub 프로필 README 안내](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 
 ```md
-![Contribution City](https://raw.githubusercontent.com/{{USERNAME}}/{{REPO_NAME}}/main/contribution-city.svg)
+![Contribution City](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_FORK/HEAD/contribution-city.svg)
 ```
 
-> `{{USERNAME}}`과 `{{REPO_NAME}}`을 본인 GitHub 사용자 이름과 저장소 이름으로 변경하세요.
+## 로컬 미리 보기와 테스트
+
+로컬에서 예시 데이터로 미리 보려면 `node generate-city.js --demo`를 실행하세요.
+
+`node --test`는 최근 7일의 표지판 숫자가 캘린더와 일치하고 API 조회가 실패해도 기존 SVG가 유지되는지 검사합니다.
 
 ## 프로젝트 구조
 
@@ -53,7 +59,7 @@
 your-repo/
 ├── .github/
 │   └── workflows/
-│       └── generate-city.yml
+│       └── contribution-city.yml
 ├── assets/
 │   ├── font/
 │   │   └── Galmuri11.ttf
@@ -62,15 +68,17 @@ your-repo/
 │   ├── MON.svg ~ SUN.svg
 │   └── 0.svg ~ 9.svg
 ├── generate-city.js
+├── docs/
+│   └── README.ko.md
 └── README.md
 ```
 
-## 환경 변수
+## 생성 스크립트 환경 변수
 
 | 변수 | 필수 | 설명 |
 |------|------|------|
-| `PAT_TOKEN` | Yes | 액세스 토큰 |
-| `GITHUB_USERNAME` | Yes | 대상 GitHub 사용자 이름 |
+| `GITHUB_TOKEN` | 예 | 기여 캘린더 조회 토큰. 워크플로는 저장소의 `PAT_TOKEN` 시크릿에서 읽습니다 |
+| `GITHUB_USERNAME` | 예 | 조회할 GitHub 사용자 이름. 워크플로는 도시를 게시하는 저장소의 소유자를 사용합니다 |
 
 ## 참고
 
