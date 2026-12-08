@@ -47,6 +47,16 @@ Add this line to `README.md` in your public profile repository (`YOUR_USERNAME/Y
 ![Contribution City](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_FORK/HEAD/contribution-city.svg)
 ```
 
+### Icecream theme
+
+To include `theme/icecream` when forking, clear **Copy the main branch only**. The same scheduled or manual run updates both images when the fork has that branch. [GitHub forking guide](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo#forking-a-repository)
+
+![Icecream city preview](docs/icecream-preview.png)
+
+```md
+![Icecream Contribution City](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_FORK/refs/heads/theme/icecream/contribution-city.svg)
+```
+
 ## Local preview and tests
 
 For a local preview with sample data, run `node generate-city.js --demo`.
@@ -79,6 +89,8 @@ your-repo/
 |----------|----------|-------------|
 | `GITHUB_TOKEN` | Yes | Contribution API token. The workflow supplies it from the `PAT_TOKEN` repository secret |
 | `GITHUB_USERNAME` | Yes | GitHub username whose calendar to read. The workflow uses the destination repository owner |
+| `CITY_THEME_ASSETS_DIR` | No | Directory for the background, buildings, and signs. Defaults to `assets/` |
+| `CITY_OUTPUT_PATH` | No | Destination SVG path. Defaults to `contribution-city.svg` alongside the generator |
 
 ## Acknowledgements
 

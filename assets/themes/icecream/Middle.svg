@@ -1,0 +1,111 @@
+<svg width="139" height="280" viewBox="0 0 139 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><style>.md-w{animation:md-fl 4s infinite}@keyframes md-fl{0%,36%,56%,100%{opacity:1}40%{opacity:.22}44%{opacity:.85}48%{opacity:.3}}.md-g{animation:md-nc 3.2s linear infinite}@keyframes md-nc{0%,100%{fill:#FF4FA3}33%{fill:#4FF3FF}66%{fill:#FFE14F}}.md-neon{animation:md-nb 4s ease-in-out infinite}@keyframes md-nb{0%,100%{fill:#4FE3F5}50%{fill:#C48BFF}}.md-beacon{animation:md-bk 1.4s steps(1) infinite}@keyframes md-bk{0%{opacity:1}50%{opacity:.1}}@media (prefers-reduced-motion: reduce){[class*="md-"]{animation:none!important}}</style></defs>
+<rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 0)" fill="#6A5AA0"/>
+<rect width="80" height="200" transform="matrix(0.866025 0.5 0 1 0 40)" fill="#41357A"/>
+<rect width="80" height="200" transform="matrix(0.866025 -0.5 0 1 69.282 80)" fill="#2A2250"/>
+<mask id="mask0_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="80" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 80)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.20s;animation-delay:-0.00s" mask="url(#mask0_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 80)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 80)" fill="#FDEFBD"/>
+</g>
+<mask id="mask1_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="93" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 93)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.93s;animation-delay:-1.37s" mask="url(#mask1_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 93)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 93)" fill="#FDEFBD"/>
+</g>
+<mask id="mask2_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="135" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 135)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.66s;animation-delay:-2.74s" mask="url(#mask2_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 135)" fill="#FF8FB8"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 135)" fill="#FFC6DC"/>
+</g>
+<mask id="mask3_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="190" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 190)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.39s;animation-delay:-4.11s" mask="url(#mask3_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 190)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 190)" fill="#FDEFBD"/>
+</g>
+<mask id="mask4_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="149" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 149)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:6.12s;animation-delay:-5.48s" mask="url(#mask4_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 149)" fill="#6FE3F2"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 149)" fill="#B5F6FD"/>
+</g>
+<mask id="mask5_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="205" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 205)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.45s;animation-delay:-0.85s" mask="url(#mask5_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 205)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 205)" fill="#FDEFBD"/>
+</g>
+<mask id="mask6_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="95" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 105)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.18s;animation-delay:-2.22s" mask="url(#mask6_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 55)" fill="#FF8FB8"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 105)" fill="#FFC6DC"/>
+</g>
+<mask id="mask7_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="205" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 215)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.91s;animation-delay:-3.59s" mask="url(#mask7_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 165)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 215)" fill="#FDEFBD"/>
+</g>
+<mask id="mask8_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.64s;animation-delay:-4.96s" mask="url(#mask8_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
+<mask id="mask9_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask9_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
+</g>
+<mask id="mask10_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:6.37s;animation-delay:-0.33s" mask="url(#mask10_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
+</g>
+<mask id="mask11_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.70s;animation-delay:-1.70s" mask="url(#mask11_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FF8FB8"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FFC6DC"/>
+</g>
+</g>
+<mask id="mask12_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="81" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 91)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.43s;animation-delay:-3.07s" mask="url(#mask12_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 41)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 91)" fill="#FDEFBD"/>
+</g>
+<mask id="mask13_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="190" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 200)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.16s;animation-delay:-4.44s" mask="url(#mask13_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 150)" fill="#6FE3F2"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 200)" fill="#B5F6FD"/>
+</g>
+<mask id="mask14_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="135" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 145)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.89s;animation-delay:-5.81s" mask="url(#mask14_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 95)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 145)" fill="#FDEFBD"/>
+</g>
+<g transform="matrix(0.866025 0.5 0 1 0 40)"><rect x="63.5" y="20" width="13" height="150" fill="#150C2E"/><rect class="md-g" x="65.5" y="26" width="9" height="10" style="animation-delay:-0.00s"/><rect x="66.5" y="28" width="3" height="6" fill="#150C2E"/><rect class="md-g" x="65.5" y="40" width="9" height="6" style="animation-delay:-0.55s"/><rect x="69.5" y="42" width="3" height="2" fill="#150C2E"/><rect class="md-g" x="65.5" y="50" width="9" height="12" style="animation-delay:-1.10s"/><rect x="66.5" y="52" width="3" height="8" fill="#150C2E"/><rect class="md-g" x="65.5" y="68" width="9" height="8" style="animation-delay:-1.65s"/><rect x="69.5" y="70" width="3" height="4" fill="#150C2E"/><rect class="md-g" x="65.5" y="80" width="9" height="12" style="animation-delay:-2.20s"/><rect x="66.5" y="82" width="3" height="8" fill="#150C2E"/><rect class="md-g" x="65.5" y="98" width="9" height="6" style="animation-delay:-2.75s"/><rect x="69.5" y="100" width="3" height="2" fill="#150C2E"/><rect class="md-g" x="65.5" y="108" width="9" height="10" style="animation-delay:-3.30s"/><rect x="66.5" y="110" width="3" height="6" fill="#150C2E"/><rect class="md-g" x="65.5" y="124" width="9" height="12" style="animation-delay:-3.85s"/><rect x="69.5" y="126" width="3" height="8" fill="#150C2E"/><rect class="md-g" x="65.5" y="140" width="9" height="8" style="animation-delay:-4.40s"/><rect x="66.5" y="142" width="3" height="4" fill="#150C2E"/><rect class="md-g" x="65.5" y="152" width="9" height="10" style="animation-delay:-4.95s"/><rect x="69.5" y="154" width="3" height="6" fill="#150C2E"/></g><polygon points="50.44,30.88 85.08,50.88 85.08,30.88 50.44,10.88" fill="#4FE3F5" class="md-neon"/><polygon points="88.12,49.12 85.08,50.88 85.08,30.88 88.12,29.12" fill="#2A93A8" /><polygon points="53.48,9.12 88.12,29.12 85.08,30.88 50.44,10.88" fill="#E9FDFF" /><circle class="md-beacon" cx="69.28" cy="17.00" r="2.3" fill="#FF3B5C"/></svg>
