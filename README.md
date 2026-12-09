@@ -37,7 +37,7 @@ Fork this repository to your personal GitHub account.
 
 ### 3. Enable scheduled refreshes
 
-In your fork, open **Actions → Generate Contribution City** and select **Enable workflow** if it’s disabled. The city is scheduled to refresh once an hour at `:00`. Select **Run workflow** to refresh on demand. Look for `contribution-city.svg` in your fork after the first successful run.
+In your fork, open **Actions → Generate Contribution City** and select **Enable workflow** if it’s disabled. The city is scheduled to refresh once an hour at `:07`. Select **Run workflow** to refresh on demand. Look for `contribution-city.svg` in your fork after the first successful run.
 
 ### 4. Add the image to your profile README
 
