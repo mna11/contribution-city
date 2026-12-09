@@ -37,7 +37,7 @@ GitHub 프로필 기여 캘린더의 최근 7일을 아이소메트릭 도시로
 
 ### 3. 예약 갱신 켜기
 
-포크에서 **Actions → Generate Contribution City**를 열고 비활성 상태라면 **Enable workflow**를 누르세요. 매시 정각에 갱신이 예약됩니다. 바로 갱신하려면 **Run workflow**를 누르세요. 첫 실행이 성공하면 포크에 `contribution-city.svg`가 생깁니다.
+포크에서 **Actions → Generate Contribution City**를 열고 비활성 상태라면 **Enable workflow**를 누르세요. 매시 7분에 갱신이 예약됩니다. 바로 갱신하려면 **Run workflow**를 누르세요. 첫 실행이 성공하면 포크에 `contribution-city.svg`가 생깁니다.
 
 ### 4. 프로필 README에 이미지 붙이기
 
