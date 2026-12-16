@@ -88,9 +88,9 @@
 
 <!-- YEAR / WEEK 텍스트 -->
 <text x="50" y="1180" class="stats-label">YEAR:</text>
-<text x="220" y="1180" class="stats-text">885</text>
+<text x="220" y="1180" class="stats-text">888</text>
 <text x="50" y="1230" class="stats-label">WEEK:</text>
-<text x="220" y="1230" class="stats-text">4</text>
+<text x="220" y="1230" class="stats-text">7</text>
 
 
 <rect width="10" height="20" transform="matrix(0.866025 -0.5 0 1 2109.66 743)" fill="#1A2E15"/>
@@ -1200,6 +1200,33 @@
 </g>
 </g>
 
+<!-- Day 7 (WED) Building (Xsmall) - 3 contributions -->
+<g transform="translate(1824.43, 670.209)">
+
+<rect width="20" height="20" transform="matrix(0.866025 0.5 -0.866025 0.5 69.3206 53)" fill="#4D4D4D"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 0 1 52 63)" fill="#262626"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0 1 69.3206 73)" fill="black"/>
+<mask id="building-7-mask0_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="26" width="139" height="81">
+<rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 106.702)" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#building-7-mask0_2_3352)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 -1 69.282 66.7017)" fill="#4D4D4D"/>
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 -1 0 106.702)" fill="#262626"/>
+<rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 146.702)" fill="black"/>
+</g>
+<rect width="60" height="60" transform="matrix(0.866025 0.5 -0.866025 0.5 68.9614 8.19336)" fill="#FDEFBD"/>
+<rect width="60" height="30" transform="matrix(0.866025 0.5 0 1 17 38.1934)" fill="#FCE593"/>
+<rect width="60" height="30" transform="matrix(0.866025 -0.5 0 1 68.9614 68.1934)" fill="#E1C665"/>
+<mask id="building-7-mask1_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="139" height="80">
+<rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 0)" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#building-7-mask1_2_3352)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 69.282 40)" fill="#4D4D4D"/>
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 0 0)" fill="#262626"/>
+<rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 -40)" fill="black"/>
+</g>
+</g>
+
 <!-- Day 7 (WED) Sign -->
 <g transform="translate(1294, 958)">
 
@@ -1246,18 +1273,33 @@
 <rect width="5" height="25" transform="matrix(0.866025 0.5 0 1 16.8999 37.7999)" fill="#ECEFF1"/>
 <rect width="7" height="25" transform="matrix(0.866025 -0.5 0 1 21.23 40.2999)" fill="#B0BEC5"/>
 <g transform="translate(30, 100)">
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 6.06201 1.70007)" fill="#FFD54F"/>
-<rect width="5" height="25" transform="matrix(0.866025 0.5 0 1 0 5.20007)" fill="#FFB300"/>
-<rect width="7" height="25" transform="matrix(0.866025 -0.5 0 1 4.33008 7.70007)" fill="#FF6F00"/>
-<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.3618 26.2)" fill="#FFD54F"/>
-<rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 4.2998 29.7)" fill="#FFB300"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 17.29 37.2)" fill="#FF6F00"/>
-<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.062 0)" fill="#FFD54F"/>
-<rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 4 3.5)" fill="#FFB300"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 16.9902 11)" fill="#FF6F00"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 23.062 10.7001)" fill="#FFD54F"/>
-<rect width="5" height="25" transform="matrix(0.866025 0.5 0 1 17 14.2001)" fill="#FFB300"/>
-<rect width="7" height="25" transform="matrix(0.866025 -0.5 0 1 21.3301 16.7001)" fill="#FF6F00"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 6.06201 23.8015)" fill="#FFD54F"/>
+<rect width="5" height="3" transform="matrix(0.866025 0.5 0 1 0 27.3015)" fill="#FFB300"/>
+<rect width="7" height="3" transform="matrix(0.866025 -0.5 0 1 4.33008 29.8015)" fill="#FF6F00"/>
+<rect width="13" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.3618 27.8)" fill="#FFD54F"/>
+<rect width="13" height="5" transform="matrix(0.866025 0.5 0 1 4.2998 31.3)" fill="#FFB300"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 15.5581 37.8)" fill="#FF6F00"/>
+<rect width="13" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.3618 12.9)" fill="#FFD54F"/>
+<rect width="13" height="5" transform="matrix(0.866025 0.5 0 1 4.2998 16.4)" fill="#FFB300"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 15.5581 22.9)" fill="#FF6F00"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 21.562 24.3002)" fill="#FFD54F"/>
+<rect width="5" height="10" transform="matrix(0.866025 0.5 0 1 15.5 27.8002)" fill="#FFB300"/>
+<rect width="7" height="10" transform="matrix(0.866025 -0.5 0 1 19.8301 30.3002)" fill="#FF6F00"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 7.16162 3)" fill="#FFD54F"/>
+<rect width="5" height="3" transform="matrix(0.866025 0.5 0 1 1.09961 6.5)" fill="#FFB300"/>
+<rect width="7" height="3" transform="matrix(0.866025 -0.5 0 1 5.42969 9)" fill="#FF6F00"/>
+<rect width="13" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.4243 0)" fill="#FFD54F"/>
+<rect width="13" height="5" transform="matrix(0.866025 0.5 0 1 4.3623 3.5)" fill="#FFB300"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 15.6206 10)" fill="#FF6F00"/>
+<rect width="13" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.4243 0)" fill="#FFD54F"/>
+<rect width="13" height="5" transform="matrix(0.866025 0.5 0 1 4.3623 3.5)" fill="#FFB300"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 15.6206 10)" fill="#FF6F00"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 21.562 9.40015)" fill="#FFD54F"/>
+<rect width="5" height="10" transform="matrix(0.866025 0.5 0 1 15.5 12.9001)" fill="#FFB300"/>
+<rect width="7" height="10" transform="matrix(0.866025 -0.5 0 1 19.8301 15.4001)" fill="#FF6F00"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 21.562 9.40015)" fill="#FFD54F"/>
+<rect width="5" height="10" transform="matrix(0.866025 0.5 0 1 15.5 12.9001)" fill="#FFB300"/>
+<rect width="7" height="10" transform="matrix(0.866025 -0.5 0 1 19.8301 15.4001)" fill="#FF6F00"/>
 </g>
 </g>
 
