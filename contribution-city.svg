@@ -88,9 +88,9 @@
 
 <!-- YEAR / WEEK 텍스트 -->
 <text x="50" y="1180" class="stats-label">YEAR:</text>
-<text x="220" y="1180" class="stats-text">875</text>
+<text x="220" y="1180" class="stats-text">882</text>
 <text x="50" y="1230" class="stats-label">WEEK:</text>
-<text x="220" y="1230" class="stats-text">6</text>
+<text x="220" y="1230" class="stats-text">13</text>
 
 
 <defs><style>.bs-lane{animation:bs-ln 4s ease-in-out infinite}@keyframes bs-ln{0%,100%{fill:#fff}50%{fill:#FFD0EA}}.bs-carA{animation:bs-ca 17s linear infinite;opacity:0}.bs-carB{animation:bs-cb 17s linear infinite;opacity:0}@keyframes bs-ca{0%{transform:translate(0,0);opacity:0}4%{opacity:1}96%{opacity:1}100%{transform:translate(1303.6px,746.5px);opacity:0}}@keyframes bs-cb{0%{transform:translate(0,0);opacity:0}4%{opacity:1}96%{opacity:1}100%{transform:translate(-1303.6px,-746.5px);opacity:0}}.bs-pt{transform-box:fill-box;transform-origin:center;opacity:0;animation:bs-fall linear infinite}@keyframes bs-fall{0%{transform:translate(0,0) rotate(0);opacity:0}6%{opacity:.95}92%{opacity:.95}100%{transform:translate(var(--dx),1340px) rotate(var(--rot));opacity:0}}@media (prefers-reduced-motion: reduce){[class*="bs-"]{animation:none!important}}</style></defs>
@@ -1251,6 +1251,120 @@
 </g>
 </g>
 
+<!-- Day 7 (TUE) Building (Middle) - 7 contributions -->
+<g transform="translate(1827.43, 569.209)">
+
+<defs><style>.md-w{animation:md-fl 4s infinite}@keyframes md-fl{0%,36%,56%,100%{opacity:1}40%{opacity:.22}44%{opacity:.85}48%{opacity:.3}}.md-g{animation:md-nc 3.2s linear infinite}@keyframes md-nc{0%,100%{fill:#FF4FA3}33%{fill:#4FF3FF}66%{fill:#FFE14F}}.md-neon{animation:md-nb 4s ease-in-out infinite}@keyframes md-nb{0%,100%{fill:#4FE3F5}50%{fill:#C48BFF}}.md-beacon{animation:md-bk 1.4s steps(1) infinite}@keyframes md-bk{0%{opacity:1}50%{opacity:.1}}@media (prefers-reduced-motion: reduce){[class*="md-"]{animation:none!important}}</style></defs>
+<rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 0)" fill="#6A5AA0"/>
+<rect width="80" height="200" transform="matrix(0.866025 0.5 0 1 0 40)" fill="#41357A"/>
+<rect width="80" height="200" transform="matrix(0.866025 -0.5 0 1 69.282 80)" fill="#2A2250"/>
+<mask id="building-7-mask0_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="80" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 80)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.20s;animation-delay:-0.00s" mask="url(#building-7-mask0_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 80)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 80)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask1_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="93" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 93)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.93s;animation-delay:-1.37s" mask="url(#building-7-mask1_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 93)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 93)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask2_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="135" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 135)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.66s;animation-delay:-2.74s" mask="url(#building-7-mask2_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 135)" fill="#FF8FB8"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 135)" fill="#FFC6DC"/>
+</g>
+<mask id="building-7-mask3_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="190" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 190)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.39s;animation-delay:-4.11s" mask="url(#building-7-mask3_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 190)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 190)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask4_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="149" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 149)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:6.12s;animation-delay:-5.48s" mask="url(#building-7-mask4_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 149)" fill="#6FE3F2"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 149)" fill="#B5F6FD"/>
+</g>
+<mask id="building-7-mask5_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="205" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 205)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.45s;animation-delay:-0.85s" mask="url(#building-7-mask5_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 205)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 205)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask6_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="95" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 105)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.18s;animation-delay:-2.22s" mask="url(#building-7-mask6_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 55)" fill="#FF8FB8"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 105)" fill="#FFC6DC"/>
+</g>
+<mask id="building-7-mask7_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="205" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 215)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.91s;animation-delay:-3.59s" mask="url(#building-7-mask7_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 165)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 215)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask8_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.64s;animation-delay:-4.96s" mask="url(#building-7-mask8_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
+<mask id="building-7-mask9_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#building-7-mask9_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask10_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:6.37s;animation-delay:-0.33s" mask="url(#building-7-mask10_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask11_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:3.70s;animation-delay:-1.70s" mask="url(#building-7-mask11_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FF8FB8"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FFC6DC"/>
+</g>
+</g>
+<mask id="building-7-mask12_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="81" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 91)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:4.43s;animation-delay:-3.07s" mask="url(#building-7-mask12_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 41)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 91)" fill="#FDEFBD"/>
+</g>
+<mask id="building-7-mask13_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="190" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 200)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.16s;animation-delay:-4.44s" mask="url(#building-7-mask13_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 150)" fill="#6FE3F2"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 200)" fill="#B5F6FD"/>
+</g>
+<mask id="building-7-mask14_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="135" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 145)" fill="#D9D9D9"/>
+</mask>
+<g class="md-w" style="animation-duration:5.89s;animation-delay:-5.81s" mask="url(#building-7-mask14_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 95)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 145)" fill="#FDEFBD"/>
+</g>
+<g transform="matrix(0.866025 0.5 0 1 0 40)"><rect x="63.5" y="20" width="13" height="150" fill="#150C2E"/><rect class="md-g" x="65.5" y="26" width="9" height="10" style="animation-delay:-0.00s"/><rect x="66.5" y="28" width="3" height="6" fill="#150C2E"/><rect class="md-g" x="65.5" y="40" width="9" height="6" style="animation-delay:-0.55s"/><rect x="69.5" y="42" width="3" height="2" fill="#150C2E"/><rect class="md-g" x="65.5" y="50" width="9" height="12" style="animation-delay:-1.10s"/><rect x="66.5" y="52" width="3" height="8" fill="#150C2E"/><rect class="md-g" x="65.5" y="68" width="9" height="8" style="animation-delay:-1.65s"/><rect x="69.5" y="70" width="3" height="4" fill="#150C2E"/><rect class="md-g" x="65.5" y="80" width="9" height="12" style="animation-delay:-2.20s"/><rect x="66.5" y="82" width="3" height="8" fill="#150C2E"/><rect class="md-g" x="65.5" y="98" width="9" height="6" style="animation-delay:-2.75s"/><rect x="69.5" y="100" width="3" height="2" fill="#150C2E"/><rect class="md-g" x="65.5" y="108" width="9" height="10" style="animation-delay:-3.30s"/><rect x="66.5" y="110" width="3" height="6" fill="#150C2E"/><rect class="md-g" x="65.5" y="124" width="9" height="12" style="animation-delay:-3.85s"/><rect x="69.5" y="126" width="3" height="8" fill="#150C2E"/><rect class="md-g" x="65.5" y="140" width="9" height="8" style="animation-delay:-4.40s"/><rect x="66.5" y="142" width="3" height="4" fill="#150C2E"/><rect class="md-g" x="65.5" y="152" width="9" height="10" style="animation-delay:-4.95s"/><rect x="69.5" y="154" width="3" height="6" fill="#150C2E"/></g><polygon points="50.44,30.88 85.08,50.88 85.08,30.88 50.44,10.88" fill="#4FE3F5" class="md-neon"/><polygon points="88.12,49.12 85.08,50.88 85.08,30.88 88.12,29.12" fill="#2A93A8" /><polygon points="53.48,9.12 88.12,29.12 85.08,30.88 50.44,10.88" fill="#E9FDFF" /><circle class="md-beacon" cx="69.28" cy="17.00" r="2.3" fill="#FF3B5C"/></g>
+
 <!-- Day 7 (TUE) Sign -->
 <g transform="translate(1294, 958)">
 
@@ -1287,18 +1401,12 @@
 <rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 55.3301 57)" fill="#FF7A95"/>
 <rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 68.3203 64.5)" fill="#C23358"/>
 </g><g transform="translate(30, 100)">
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 6.06201 1.70007)" fill="#FFD54F"/>
-<rect width="5" height="25" transform="matrix(0.866025 0.5 0 1 0 5.20007)" fill="#FFB300"/>
-<rect width="7" height="25" transform="matrix(0.866025 -0.5 0 1 4.33008 7.70007)" fill="#FF6F00"/>
-<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.3618 26.2)" fill="#FFD54F"/>
-<rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 4.2998 29.7)" fill="#FFB300"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 17.29 37.2)" fill="#FF6F00"/>
-<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.062 0)" fill="#FFD54F"/>
-<rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 4 3.5)" fill="#FFB300"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 16.9902 11)" fill="#FF6F00"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 23.062 10.7001)" fill="#FFD54F"/>
-<rect width="5" height="25" transform="matrix(0.866025 0.5 0 1 17 14.2001)" fill="#FFB300"/>
-<rect width="7" height="25" transform="matrix(0.866025 -0.5 0 1 21.3301 16.7001)" fill="#FF6F00"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 16.415 10.1237)" fill="#FFD54F"/>
+<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 10.353 13.6237)" fill="#FFB300"/>
+<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 14.6831 16.1237)" fill="#FF6F00"/>
+<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 7.71143 0.289795)" fill="#FFD54F"/>
+<rect width="15" height="5" transform="matrix(0.866025 0.5 -9.77041e-09 1 1.64893 3.78979)" fill="#FFB300"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 -9.77041e-09 1 14.6392 11.2897)" fill="#FF6F00"/>
 </g>
 </g>
 
