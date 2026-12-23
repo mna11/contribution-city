@@ -90,7 +90,7 @@
 <text x="50" y="1180" class="stats-label">YEAR:</text>
 <text x="220" y="1180" class="stats-text">883</text>
 <text x="50" y="1230" class="stats-label">WEEK:</text>
-<text x="220" y="1230" class="stats-text">11</text>
+<text x="220" y="1230" class="stats-text">10</text>
 
 
 <rect width="10" height="20" transform="matrix(0.866025 -0.5 0 1 2109.66 743)" fill="#1A2E15"/>
@@ -741,7 +741,7 @@
 <rect width="10" height="20" transform="matrix(0.866025 0.5 0 1 1725 573)" fill="#388E3C"/>
 <rect width="10" height="20" transform="matrix(0.866025 -0.5 0 1 1733.66 578)" fill="#1B5E20"/>
 
-<!-- Day 1 (THU) Building (Xsmall) - 1 contributions -->
+<!-- Day 1 (FRI) Building (Xsmall) - 1 contributions -->
 <g transform="translate(649.904, 0)">
 
 <rect width="20" height="20" transform="matrix(0.866025 0.5 -0.866025 0.5 69.3206 53)" fill="#4D4D4D"/>
@@ -768,78 +768,8 @@
 </g>
 </g>
 
-<!-- Day 1 (THU) Sign -->
+<!-- Day 1 (FRI) Sign -->
 <g transform="translate(115, 284)">
-
-<rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
-<rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
-<rect width="15" height="150" transform="matrix(0.866025 -0.5 0 1 86.6025 57.5)" fill="#795548"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 17.9634 32.8245)" fill="#B0BEC5"/>
-<rect width="5" height="28" transform="matrix(0.866025 0.5 0 1 11.9014 36.3245)" fill="#ECEFF1"/>
-<rect width="7" height="28" transform="matrix(0.866025 -0.5 0 1 16.2314 38.8245)" fill="#B0BEC5"/>
-<rect width="20" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 9.93018 23.4898)" fill="#B0BEC5"/>
-<rect width="20" height="5" transform="matrix(0.866025 0.5 -9.77041e-09 1 3.86768 26.9898)" fill="#ECEFF1"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 -9.77041e-09 1 21.188 36.9899)" fill="#B0BEC5"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 58.9639 49.2)" fill="#B0BEC5"/>
-<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 52.9019 52.7)" fill="#ECEFF1"/>
-<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 57.2319 55.2)" fill="#B0BEC5"/>
-<rect width="10" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 63.0903 76.6068)" fill="#B0BEC5"/>
-<rect width="10" height="5" transform="matrix(0.866025 0.5 -9.77041e-09 1 57.0278 80.1067)" fill="#ECEFF1"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 -9.77041e-09 1 65.688 85.1068)" fill="#B0BEC5"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 70.9639 56.2)" fill="#B0BEC5"/>
-<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 64.9019 59.7)" fill="#ECEFF1"/>
-<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 69.2319 62.2)" fill="#B0BEC5"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 30.9639 36.2)" fill="#B0BEC5"/>
-<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 24.9019 39.7)" fill="#ECEFF1"/>
-<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 29.2319 42.2)" fill="#B0BEC5"/>
-<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 34.6133 50.9902)" fill="#B0BEC5"/>
-<rect width="15" height="5" transform="matrix(0.866025 0.5 -9.77041e-09 1 28.5508 54.4902)" fill="#ECEFF1"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 -9.77041e-09 1 41.541 61.9901)" fill="#B0BEC5"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 46.9639 44.2)" fill="#B0BEC5"/>
-<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 40.9019 47.7)" fill="#ECEFF1"/>
-<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 45.2319 50.2)" fill="#B0BEC5"/>
-<g transform="translate(30, 100)">
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 7.06201 3)" fill="#FFD54F"/>
-<rect width="5" height="5" transform="matrix(0.866025 0.5 0 1 1 6.5)" fill="#FFB300"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 5.33008 9)" fill="#FF6F00"/>
-<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 6.06201 26.9998)" fill="#FFD54F"/>
-<rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 0 30.4998)" fill="#FFB300"/>
-<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 12.9902 37.9998)" fill="#FF6F00"/>
-<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 11.062 0)" fill="#FFD54F"/>
-<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 5 3.5)" fill="#FFB300"/>
-<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 9.33008 6)" fill="#FF6F00"/>
-</g>
-</g>
-
-<!-- Day 2 (FRI) Building (Xsmall) - 1 contributions -->
-<g transform="translate(832.888, 104.52199999999999)">
-
-<rect width="20" height="20" transform="matrix(0.866025 0.5 -0.866025 0.5 69.3206 53)" fill="#4D4D4D"/>
-<rect width="20" height="80" transform="matrix(0.866025 0.5 0 1 52 63)" fill="#262626"/>
-<rect width="20" height="80" transform="matrix(0.866025 -0.5 0 1 69.3206 73)" fill="black"/>
-<mask id="building-2-mask0_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="26" width="139" height="81">
-<rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 106.702)" fill="#D9D9D9"/>
-</mask>
-<g mask="url(#building-2-mask0_2_3352)">
-<rect width="80" height="40" transform="matrix(0.866025 0.5 0 -1 69.282 66.7017)" fill="#4D4D4D"/>
-<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 -1 0 106.702)" fill="#262626"/>
-<rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 146.702)" fill="black"/>
-</g>
-<rect width="60" height="60" transform="matrix(0.866025 0.5 -0.866025 0.5 68.9614 8.19336)" fill="#FDEFBD"/>
-<rect width="60" height="30" transform="matrix(0.866025 0.5 0 1 17 38.1934)" fill="#FCE593"/>
-<rect width="60" height="30" transform="matrix(0.866025 -0.5 0 1 68.9614 68.1934)" fill="#E1C665"/>
-<mask id="building-2-mask1_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="139" height="80">
-<rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 0)" fill="#D9D9D9"/>
-</mask>
-<g mask="url(#building-2-mask1_2_3352)">
-<rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 69.282 40)" fill="#4D4D4D"/>
-<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 0 0)" fill="#262626"/>
-<rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 -40)" fill="black"/>
-</g>
-</g>
-
-<!-- Day 2 (FRI) Sign -->
-<g transform="translate(302, 388)">
 
 <rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
 <rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
@@ -884,8 +814,8 @@
 </g>
 </g>
 
-<!-- Day 3 (SAT) Sign -->
-<g transform="translate(482, 498)">
+<!-- Day 2 (SAT) Sign -->
+<g transform="translate(302, 388)">
 
 <rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
 <rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
@@ -945,8 +875,8 @@
 </g>
 </g>
 
-<!-- Day 4 (SUN) Sign -->
-<g transform="translate(680, 610)">
+<!-- Day 3 (SUN) Sign -->
+<g transform="translate(482, 498)">
 
 <rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
 <rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
@@ -1024,16 +954,16 @@
 </g>
 </g>
 
-<!-- Day 5 (MON) Building (Xsmall) - 1 contributions -->
-<g transform="translate(1416.55, 440.221)">
+<!-- Day 4 (MON) Building (Xsmall) - 1 contributions -->
+<g transform="translate(1212.87, 323.945)">
 
 <rect width="20" height="20" transform="matrix(0.866025 0.5 -0.866025 0.5 69.3206 53)" fill="#4D4D4D"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 0 1 52 63)" fill="#262626"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0 1 69.3206 73)" fill="black"/>
-<mask id="building-5-mask0_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="26" width="139" height="81">
+<mask id="building-4-mask0_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="26" width="139" height="81">
 <rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 106.702)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-5-mask0_2_3352)">
+<g mask="url(#building-4-mask0_2_3352)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 -1 69.282 66.7017)" fill="#4D4D4D"/>
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 -1 0 106.702)" fill="#262626"/>
 <rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 146.702)" fill="black"/>
@@ -1041,18 +971,18 @@
 <rect width="60" height="60" transform="matrix(0.866025 0.5 -0.866025 0.5 68.9614 8.19336)" fill="#FDEFBD"/>
 <rect width="60" height="30" transform="matrix(0.866025 0.5 0 1 17 38.1934)" fill="#FCE593"/>
 <rect width="60" height="30" transform="matrix(0.866025 -0.5 0 1 68.9614 68.1934)" fill="#E1C665"/>
-<mask id="building-5-mask1_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="139" height="80">
+<mask id="building-4-mask1_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="139" height="80">
 <rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 0)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-5-mask1_2_3352)">
+<g mask="url(#building-4-mask1_2_3352)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 69.282 40)" fill="#4D4D4D"/>
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 0 0)" fill="#262626"/>
 <rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 -40)" fill="black"/>
 </g>
 </g>
 
-<!-- Day 5 (MON) Sign -->
-<g transform="translate(876, 728)">
+<!-- Day 4 (MON) Sign -->
+<g transform="translate(680, 610)">
 
 <rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
 <rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
@@ -1127,121 +1057,121 @@
 </g>
 </g>
 
-<!-- Day 6 (TUE) Building (Middle) - 7 contributions -->
-<g transform="translate(1621.83, 453.808)">
+<!-- Day 5 (TUE) Building (Middle) - 7 contributions -->
+<g transform="translate(1419.55, 339.221)">
 
 <rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 0)" fill="#9A9A9A"/>
 <rect width="80" height="200" transform="matrix(0.866025 0.5 0 1 0 40)" fill="#737373"/>
 <rect width="80" height="200" transform="matrix(0.866025 -0.5 0 1 69.282 80)" fill="#4D4D4D"/>
-<mask id="building-6-mask0_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="80" width="18" height="50">
+<mask id="building-5-mask0_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="80" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 80)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask0_2_3169)">
+<g mask="url(#building-5-mask0_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 80)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 80)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask1_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="93" width="18" height="50">
+<mask id="building-5-mask1_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="93" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 93)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask1_2_3169)">
+<g mask="url(#building-5-mask1_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 93)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 93)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask2_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="135" width="18" height="50">
+<mask id="building-5-mask2_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="135" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 135)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask2_2_3169)">
+<g mask="url(#building-5-mask2_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 135)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 135)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask3_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="190" width="18" height="50">
+<mask id="building-5-mask3_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="11" y="190" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 11 190)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask3_2_3169)">
+<g mask="url(#building-5-mask3_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 11 190)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 80.282 190)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask4_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="149" width="18" height="50">
+<mask id="building-5-mask4_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="149" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 149)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask4_2_3169)">
+<g mask="url(#building-5-mask4_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 149)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 149)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask5_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="205" width="18" height="50">
+<mask id="building-5-mask5_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="35" y="205" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 0.5 0 1 35 205)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask5_2_3169)">
+<g mask="url(#building-5-mask5_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 35 205)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 104.282 205)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask6_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="95" width="18" height="50">
+<mask id="building-5-mask6_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="95" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 105)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask6_2_3169)">
+<g mask="url(#building-5-mask6_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 55)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 105)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask7_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="205" width="18" height="50">
+<mask id="building-5-mask7_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="205" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 215)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask7_2_3169)">
+<g mask="url(#building-5-mask7_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 165)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 215)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask8_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<mask id="building-5-mask8_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask8_2_3169)">
+<g mask="url(#building-5-mask8_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
-<mask id="building-6-mask9_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<mask id="building-5-mask9_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask9_2_3169)">
-<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
-<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
-</g>
-<mask id="building-6-mask10_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
-<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
-</mask>
-<g mask="url(#building-6-mask10_2_3169)">
+<g mask="url(#building-5-mask9_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask11_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<mask id="building-5-mask10_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask11_2_3169)">
+<g mask="url(#building-5-mask10_2_3169)">
+<rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
+<rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
+</g>
+<mask id="building-5-mask11_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="82" y="150" width="18" height="50">
+<rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 82 160)" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#building-5-mask11_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 30.0386 110)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 12.718 160)" fill="#FDEFBD"/>
 </g>
 </g>
-<mask id="building-6-mask12_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="81" width="18" height="50">
+<mask id="building-5-mask12_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="81" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 91)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask12_2_3169)">
+<g mask="url(#building-5-mask12_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 41)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 91)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask13_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="190" width="18" height="50">
+<mask id="building-5-mask13_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="190" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 200)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask13_2_3169)">
+<g mask="url(#building-5-mask13_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 150)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 200)" fill="#FDEFBD"/>
 </g>
-<mask id="building-6-mask14_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="135" width="18" height="50">
+<mask id="building-5-mask14_2_3169" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="111" y="135" width="18" height="50">
 <rect width="20" height="40" transform="matrix(0.866025 -0.5 0 1 111 145)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-6-mask14_2_3169)">
+<g mask="url(#building-5-mask14_2_3169)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 59.0386 95)" fill="#FCE593"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0.866025 0.5 41.718 145)" fill="#FDEFBD"/>
 </g>
 </g>
 
-<!-- Day 6 (TUE) Sign -->
-<g transform="translate(1081, 847)">
+<!-- Day 5 (TUE) Sign -->
+<g transform="translate(876, 728)">
 
 <rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
 <rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
@@ -1283,16 +1213,16 @@
 </g>
 </g>
 
-<!-- Day 7 (WED) Building (Xsmall) - 1 contributions -->
-<g transform="translate(1824.43, 670.209)">
+<!-- Day 6 (WED) Building (Xsmall) - 1 contributions -->
+<g transform="translate(1618.83, 554.808)">
 
 <rect width="20" height="20" transform="matrix(0.866025 0.5 -0.866025 0.5 69.3206 53)" fill="#4D4D4D"/>
 <rect width="20" height="80" transform="matrix(0.866025 0.5 0 1 52 63)" fill="#262626"/>
 <rect width="20" height="80" transform="matrix(0.866025 -0.5 0 1 69.3206 73)" fill="black"/>
-<mask id="building-7-mask0_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="26" width="139" height="81">
+<mask id="building-6-mask0_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="26" width="139" height="81">
 <rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 106.702)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-7-mask0_2_3352)">
+<g mask="url(#building-6-mask0_2_3352)">
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 -1 69.282 66.7017)" fill="#4D4D4D"/>
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 -1 0 106.702)" fill="#262626"/>
 <rect width="80" height="80" transform="matrix(0.866025 -0.5 -0.866025 -0.5 69.282 146.702)" fill="black"/>
@@ -1300,18 +1230,18 @@
 <rect width="60" height="60" transform="matrix(0.866025 0.5 -0.866025 0.5 68.9614 8.19336)" fill="#FDEFBD"/>
 <rect width="60" height="30" transform="matrix(0.866025 0.5 0 1 17 38.1934)" fill="#FCE593"/>
 <rect width="60" height="30" transform="matrix(0.866025 -0.5 0 1 68.9614 68.1934)" fill="#E1C665"/>
-<mask id="building-7-mask1_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="139" height="80">
+<mask id="building-6-mask1_2_3352" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="139" height="80">
 <rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 0)" fill="#D9D9D9"/>
 </mask>
-<g mask="url(#building-7-mask1_2_3352)">
+<g mask="url(#building-6-mask1_2_3352)">
 <rect width="80" height="40" transform="matrix(0.866025 -0.5 0 1 69.282 40)" fill="#4D4D4D"/>
 <rect width="80" height="40" transform="matrix(0.866025 0.5 0 1 0 0)" fill="#262626"/>
 <rect width="80" height="80" transform="matrix(0.866025 0.5 -0.866025 0.5 69.282 -40)" fill="black"/>
 </g>
 </g>
 
-<!-- Day 7 (WED) Sign -->
-<g transform="translate(1294, 958)">
+<!-- Day 6 (WED) Sign -->
+<g transform="translate(1081, 847)">
 
 <rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
 <rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
@@ -1365,6 +1295,52 @@
 <rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 11.062 0)" fill="#FFD54F"/>
 <rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 5 3.5)" fill="#FFB300"/>
 <rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 9.33008 6)" fill="#FF6F00"/>
+</g>
+</g>
+
+<!-- Day 7 (THU) Sign -->
+<g transform="translate(1294, 958)">
+
+<rect width="100" height="15" transform="matrix(0.866025 0.5 -0.866025 0.5 12.9902 0)" fill="#A1887F"/>
+<rect width="100" height="150" transform="matrix(0.866025 0.5 0 1 0 7.5)" fill="#4E342E"/>
+<rect width="15" height="150" transform="matrix(0.866025 -0.5 0 1 86.6025 57.5)" fill="#795548"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 17.9634 32.8245)" fill="#B0BEC5"/>
+<rect width="5" height="28" transform="matrix(0.866025 0.5 0 1 11.9014 36.3245)" fill="#ECEFF1"/>
+<rect width="7" height="28" transform="matrix(0.866025 -0.5 0 1 16.2314 38.8245)" fill="#B0BEC5"/>
+<rect width="20" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 9.93018 23.4898)" fill="#B0BEC5"/>
+<rect width="20" height="5" transform="matrix(0.866025 0.5 -9.77041e-09 1 3.86768 26.9898)" fill="#ECEFF1"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 -9.77041e-09 1 21.188 36.9899)" fill="#B0BEC5"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 58.9639 49.2)" fill="#B0BEC5"/>
+<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 52.9019 52.7)" fill="#ECEFF1"/>
+<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 57.2319 55.2)" fill="#B0BEC5"/>
+<rect width="10" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 63.0903 76.6068)" fill="#B0BEC5"/>
+<rect width="10" height="5" transform="matrix(0.866025 0.5 -9.77041e-09 1 57.0278 80.1067)" fill="#ECEFF1"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 -9.77041e-09 1 65.688 85.1068)" fill="#B0BEC5"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 70.9639 56.2)" fill="#B0BEC5"/>
+<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 64.9019 59.7)" fill="#ECEFF1"/>
+<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 69.2319 62.2)" fill="#B0BEC5"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 30.9639 36.2)" fill="#B0BEC5"/>
+<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 24.9019 39.7)" fill="#ECEFF1"/>
+<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 29.2319 42.2)" fill="#B0BEC5"/>
+<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 34.6133 50.9902)" fill="#B0BEC5"/>
+<rect width="15" height="5" transform="matrix(0.866025 0.5 -9.77041e-09 1 28.5508 54.4902)" fill="#ECEFF1"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 -9.77041e-09 1 41.541 61.9901)" fill="#B0BEC5"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 46.9639 44.2)" fill="#B0BEC5"/>
+<rect width="5" height="30" transform="matrix(0.866025 0.5 0 1 40.9019 47.7)" fill="#ECEFF1"/>
+<rect width="7" height="30" transform="matrix(0.866025 -0.5 0 1 45.2319 50.2)" fill="#B0BEC5"/>
+<g transform="translate(30, 100)">
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 6.06201 1.70007)" fill="#FFD54F"/>
+<rect width="5" height="25" transform="matrix(0.866025 0.5 0 1 0 5.20007)" fill="#FFB300"/>
+<rect width="7" height="25" transform="matrix(0.866025 -0.5 0 1 4.33008 7.70007)" fill="#FF6F00"/>
+<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.3618 26.2)" fill="#FFD54F"/>
+<rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 4.2998 29.7)" fill="#FFB300"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 17.29 37.2)" fill="#FF6F00"/>
+<rect width="15" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 10.062 0)" fill="#FFD54F"/>
+<rect width="15" height="5" transform="matrix(0.866025 0.5 0 1 4 3.5)" fill="#FFB300"/>
+<rect width="7" height="5" transform="matrix(0.866025 -0.5 0 1 16.9902 11)" fill="#FF6F00"/>
+<rect width="5" height="7" transform="matrix(0.866025 0.5 -0.866025 0.5 23.062 10.7001)" fill="#FFD54F"/>
+<rect width="5" height="25" transform="matrix(0.866025 0.5 0 1 17 14.2001)" fill="#FFB300"/>
+<rect width="7" height="25" transform="matrix(0.866025 -0.5 0 1 21.3301 16.7001)" fill="#FF6F00"/>
 </g>
 </g>
 
